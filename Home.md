@@ -1,1 +1,1 @@
-Welcome to the stuff wiki!
+check the other pages

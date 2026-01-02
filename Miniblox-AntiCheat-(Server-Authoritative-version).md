@@ -41,3 +41,13 @@ Everything you can think of now uses the simulated position (except chunk loadin
 
 Desync is an exploit abusing lenience provided by the AntiCheat when you stop incrementing your input sequence number (i.e. if you go into an unloaded chunk).
 You will desync from the server, and your position will only update every time the server resets your position (20 ticks).
+
+# Bugs and Falses
+
+This AntiCheat is very strict and very easy to false (and sometimes even bug).
+
+Here's a list of falses that I know right now and remember:
+- Throwing a fireball at someone will make them desync into the ground.
+- Bridging too fast will sometimes (but less frequently as previously?) desync you into the void.
+- Sometimes you can be phased out of your own cage (same thing as the improper prediction / prediction into walls bug?)
+- Sometimes the anticheat bugs out, flags you once, and then you can just collide against a wall (and the AntiCheat will improperly predict you into the wall)

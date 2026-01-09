@@ -48,6 +48,6 @@ This AntiCheat is very strict and very easy to false (and sometimes even bug).
 
 Here's a list of falses that I know right now and remember:
 - Throwing a fireball at someone will make them desync into the ground.
-- Bridging too fast will sometimes (but less frequently as previously?) desync you into the void.
+- Bridging too fast will sometimes (but less frequently as previously?) desync you into the void. (doesn't happen anymore? I think it's fixed)
 - Sometimes you can be phased out of your own cage (same thing as the improper prediction / prediction into walls bug?)
 - Sometimes the anticheat bugs out, flags you once, and then you can just collide against a wall (and the AntiCheat will improperly predict you into the wall)

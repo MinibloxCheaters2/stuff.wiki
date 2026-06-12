@@ -37,7 +37,10 @@ One of my old (because I got bored and realized that it desyncs a lot) speed byp
 was spamming /resync a bunch of times in order to go faster (because the translation layer would set me back to resync, but then the anticheat would set me where I was, due to the last teleport position being away from).
 Everything you can think of now uses the simulated position (except chunk loading), this includes fall damage, attacking, placing, and more.
 
-# Desync
+# [PATCHED] Desync
+
+> [!IMPORTANT]
+> Desync has been patched today (6/12/2026). RIP Desync, 2025-2026. Instead of accepting your position every ~20 ticks, the anticheat now ignores your input if you don't increment your sequence number.
 
 Desync is an exploit abusing lenience provided by the AntiCheat when you stop incrementing your input sequence number (i.e. if you go into an unloaded chunk).
 You will desync from the server, and your position will only update every time the server resets your position (20 ticks).

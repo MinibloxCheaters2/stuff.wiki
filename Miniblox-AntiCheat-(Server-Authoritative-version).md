@@ -12,7 +12,7 @@
 > Other servers (such as Murder Mystery, Parkour, player worlds / planets, etc.) are using the old ac.
 >
 > You can detect if the new AntiCheat is present by simply sending a few fake input packets (i.e. left, right, forward, backward, jumping, sneaking, and sprinting to false) and seeing if the server replies with a `SPacketPlayerReconciliation` packet.
->
+> Miniblox calls servers with this AntiCheat, "combat servers".
 
 > [!NOTE]
 > Note that in i.e. creative or spectator mode (or just whenever you have fly permissions?), you are exempt from the AntiCheat.
